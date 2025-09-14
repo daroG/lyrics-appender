@@ -1,0 +1,15 @@
+[project]
+name = "lyrics-appender"
+version = "0.1.0"
+description = "Simple script adding the lyrics to the MuseScore files"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "loguru>=0.7.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.13.0",
+]
